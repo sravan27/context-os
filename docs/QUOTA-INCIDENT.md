@@ -1,6 +1,6 @@
 # Context OS · Quota Incident
 
-**Turn a cache-drop anecdote into a reproducible support packet.** Most usage tools aggregate tokens and estimate costs. Quota Incident is for a different job: finding a first-request cache drop after an observed idle gap, checking whether cache reuse returns, and showing nearby quota readings without claiming that the request caused the charge.
+**Turn a cache-drop anecdote into a reproducible bug-report packet.** Most usage tools aggregate tokens and estimate costs. Quota Incident is for a different job: finding a first-request cache drop after an observed idle gap, checking whether cache reuse returns, and showing nearby quota readings without claiming that the request caused the charge.
 
 [Open the synthetic demo](quota-incident-demo.html) (download the HTML and open locally if GitHub shows source). All demo data is synthetic.
 
@@ -19,7 +19,9 @@ On Windows PowerShell use `py -3` instead of `python3`, if needed. The default r
 py -3 python/quota_incident.py "C:\\path\\to\\session.jsonl" --format markdown --include-times --output support-note.md
 ```
 
-Open `quota-incident.html` in your browser; print to PDF if desired. Existing output files are never overwritten. The default does not expose incident UTC times; **`--include-times`** explicitly adds them for support if desired. Review before sharing, even when no times are included.
+Open `quota-incident.html` in your browser; print to PDF if desired. Existing output files are never overwritten. The default does not expose incident UTC times; **`--include-times`** explicitly adds them for reproduction if desired. Review before sharing, even when no times are included.
+
+For personal plans, [OpenAI’s current guidance](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) says Support cannot investigate unexpectedly early limits or excess credit usage. Use this independent tool for self-diagnosis or a maintainer-ready reproduction, not to seek a quota reversal or determine refunds. Quota percentages in the report are **used**, not remaining.
 
 ## What makes the evidence useful
 
