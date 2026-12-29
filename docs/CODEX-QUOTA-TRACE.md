@@ -29,3 +29,7 @@ Recent user reports describe [persistent-cache misses on resume](https://github.
 Six synthetic regression tests: duplicate counting, cold-resume detection, cumulative-vs-last mismatches, partial initial counters and counter resets, quota cycle separation, malformed/nonusage records, and empty input. Run locally without network access.
 
 For teams that want a deeper repository-level investigation, see the existing [agent cost audit scope](https://sravan27.github.io/money-27-proof/agent-cost-leak-audit.html). The diagnostic is free; a paid audit should validate actual workflow outcomes and bills before promising savings.
+
+## New: incident evidence report
+
+For a shareable on-device HTML report, response-ID deduplication, thread-aware cache recovery and reset-window evidence, use [Quota Incident](QUOTA-INCIDENT.md).
